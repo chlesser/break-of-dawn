@@ -9,7 +9,6 @@
 #### Special Abilities
 **Ability:** Any abilities the turret has that aren’t universal among all weapons.
 
-
 ### Ammo Die  
 Each weapon has a certain amount of ammo die. Anytime a creature makes an attack with a weapon they roll one of the weapon’s ammo die. When a 1 is rolled, the weapon loses that ammo die and the creature must use a Secondary Operation to reload that weapon on their next turn. When a weapon loses all of its ammo die, it can no longer be used until more ammo for the weapon is found. Usually the GM does not roll ammo dice.
 
