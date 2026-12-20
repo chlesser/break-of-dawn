@@ -5,7 +5,8 @@ As command gives the order for the enemy base to be blown to smithereens, the De
 **Statistics:**  
 Health: 55  
 Shields: 60  
-Health per rank up: 6 (1d10)  
+Health Per Rank Up: 6 (1d10) 
+Interaction Points Per Rank Up: 5
 Speed: 25 feet  
 Size: Medium  
 Recommended Starting Weaponry: Grenade Launcher, Magnum Pistol  

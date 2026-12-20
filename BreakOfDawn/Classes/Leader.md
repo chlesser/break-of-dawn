@@ -4,7 +4,8 @@ As explosions sound in the distance, a Spartan rises from her trench and leads a
 **Statistics:**   
 Health: 35  
 Shields: 50  
-Health per rank up: 5 (1d8)  
+Health Per Rank Up: 5 (1d8)  
+Interaction Points Per Rank Up: 5
 Speed: 30 feet  
 Size: Medium  
 Recommended Starting Weaponry: Battle Rifle, Magnum Pistol  

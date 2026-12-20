@@ -4,7 +4,8 @@ The grass rustles as a Spartan armed only with a knife soundlessly sneaks up on 
 #### Statistics
 Health: 30  
 Shields: 35  
-Health per rank up: 4 (1d6)  
+Health Per Rank Up: 4 (1d6)  
+Interaction Points Per Rank Up: 5
 Speed: 45 feet  
 Size: Medium  
 Recommended Starting Weaponry: A Shotgun and a Magnum Pistol  

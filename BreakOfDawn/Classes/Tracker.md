@@ -4,7 +4,8 @@ Scouting ahead of the rest of the fireteam, the Tracker aims to gather valuable 
 **Statistics:**  
 Health: 30  
 Shields: 40  
-Health per rank up: 4 (1d6)  
+Health Per Rank Up: 4 (1d6)  
+Interaction Points Per Rank Up: 5
 Speed: 40 feet  
 Size: Medium  
 Recommended Starting Weaponry: DMR, Magnum Pistol  

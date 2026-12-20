@@ -4,7 +4,8 @@ A single Spartan charges a line of elites, wielding an assault rifle with deadly
 **Statistics**:  
 Health: 40  
 Shields: 40  
-Health per rank up: 5 (1d8)  
+Health Per Rank Up: 5 (1d8) 
+Interaction Points Per Rank Up: 5
 Speed: 35 feet  
 Size: Medium  
 Recommended Starting Weaponry: An Assault Rifle and a Magnum Pistol  
