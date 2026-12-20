@@ -10,7 +10,7 @@
 **Ability:** Any abilities the turret has that aren’t universal among all weapons.
 
 ### Ammo Die  
-Each weapon has a certain amount of ammo die. Anytime a creature makes an attack with a weapon they roll one of the weapon’s ammo die. When a 1 is rolled, the weapon loses that ammo die and the creature must use a Secondary Operation to reload that weapon on their next turn. When a weapon loses all of its ammo die, it can no longer be used until more ammo for the weapon is found. Usually the GM does not roll ammo dice.
+Each weapon has a certain amount of ammo die. At the end of your turn, if you used a weapon, roll 1 of that weapon’s ammo die. When a 1 is rolled, the weapon loses that ammo die and the creature must use a Secondary Operation to reload that weapon before using it again. When a weapon loses all of its ammo die, it can no longer be used until more ammo for the weapon is found. Usually the GM does not roll ammo dice.
 
 ### Attacking Beyond Range  
 When making an attack beyond the range of a weapon, the Dodge DC decreases by 10 for every 10 feet beyond the weapon’s range (rounding down). For precision weapons, the Dodge DC only decreases by 5 for every 10 feet beyond the weapon’s range (rounding down). When the Dodge DC of the weapon reaches 0, the attack automatically misses.
