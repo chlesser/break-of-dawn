@@ -1,3 +1,3 @@
 ### Grapple
 **Cost**: Primary Operation, Secondary Operation, Tertiary Operation  
-**Effect**: You target one creature within 5 feet and have a Lifting contest with them. On a failure the creature is exposed to the Grappled effect.
+**Effect**: Target one creature that is your size or smaller within 5 feet. Have a Lifting contest with them. On a failure the creature is exposed to the Grappled effect.

@@ -28,7 +28,7 @@ This is a list of all the playable character classes in Break of Dawn. This incl
 ![[Homeworlds/Homeworlds]]
 # Weaponry
 ![[Weapons/Weapons]]
-![[Grenades/Grenades]]
+![[Grenades]]
 ![[Turrets/Turrets]]
 ![[Attachments]]
 # Vehicles

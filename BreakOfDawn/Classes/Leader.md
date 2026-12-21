@@ -27,7 +27,7 @@ Grenade Slots: 6
 ### 1st Lieutenant
 **Well-Rounded:** You may add \+2 damage to all weapon attacks.  
 **Fast:** Gain an extra \+5 feet of movement speed.  
-**Medic:** During a downtime, you can create up to 3 medpacs.
+**Medic:** During a downtime, you can create up to 3 medkits.
 
 ### Captain
 **Assist:** When someone attacks a creature you damaged during your last turn, each of your allies attacks deals an additional \+3 damage, and the target’s dodge is decreased by \-5.  

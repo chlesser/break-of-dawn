@@ -27,7 +27,7 @@ Grenade Slots: 6
 ### 1st Lieutenant
 **Well-Rounded:** You may add \+2 damage to all weapon attacks.  
 **Fast:** Gain an extra \+5 movement speed.  
-**Medic:** During a downtime, you can create up to 3 medpacs.
+**Medic:** During a downtime, you can create up to 3 medkits.
 
 ### Captain
 **Revitalize:** Twice per downtime, you may use a Secondary Operation to regain \+9 (2d8) health.   
