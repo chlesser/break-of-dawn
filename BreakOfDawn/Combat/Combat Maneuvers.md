@@ -45,7 +45,7 @@ In combat, creatures are capable of making quick maneuvers in the heat of battle
 
 ![[Prime]]
 
-![[Punch]]
+![[Melee Attack]]
 
 ![[Push]]
 

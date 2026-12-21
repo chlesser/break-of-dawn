@@ -7,7 +7,7 @@
 [[Heal]]
 [[Hijack]]
 [[Hide]]
-[[Punch]]
+[[Melee Attack]]
 [[Revive]]
 [[Take Caution]]
 [[Throw]]
