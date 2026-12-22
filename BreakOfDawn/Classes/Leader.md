@@ -15,7 +15,7 @@ Gun Slots: 3
 Grenade Slots: 6
 
 ### Starting Ability
-*Command*. Twice per downtime, as a Secondary Operation, you may command an ally to take a Primary Operation at the same time that you take yours. 
+*Command*. Twice per downtime, as a Secondary Operation, you may command an ally that can hear you to take a Primary Operation at the same time that you take yours. 
 
 ### 2nd Lieutenant
 **Hearty:** Add \+7 to your base health.  
