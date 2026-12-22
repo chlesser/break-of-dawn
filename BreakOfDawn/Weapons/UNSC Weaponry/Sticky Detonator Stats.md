@@ -7,6 +7,6 @@
 #### Special Abilities
 **Sticky:** The projectiles of this weapon attach themselves to objects or creatures that they hit, requiring a DC 65 Lifting interaction to remove if they do not explode outright. If the attack misses the target creature, the projectile becomes attached to an unoccupied space up to 10 feet behind them.
 
-**Charge Up:** If you hit a creature or object with this weapon, you can use Primary Operation to amplify the charge, dealing more damage. For each Operation you amplify the charge, it will deal an additional +11 (2d10) explosive damage to a maximum of +50 (9d10) additional Explosive damage. Additionally, you can use a Secondary Operation to detonate it anytime beforehand on your turn.
+**Charge Up:** If you hit a creature or object with this weapon, you can use Primary Operation to amplify the charge, dealing more damage. For each Operation you amplify the charge, it will deal an additional +11 (2d10) explosive damage to a maximum of +50 (9d10) Explosive damage. Additionally, you can use a Secondary Operation to detonate it anytime beforehand on your turn.
 
 **Detonation:** Any creature within 5 feet of the detonation must make a dodge or take half damage (rounded down), taking no damage on a success.
