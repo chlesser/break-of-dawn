@@ -31,7 +31,7 @@ Grenade Slots: 10
 **Vigorous:** You receive a \+20 for any lifting check you make.
 
 ### Captain
-**Demolitions Expert:** You can treat all explosive weapons as one size category smaller.  
+**Demolitions Expert:** All explosive weapons take up one less gun slot.
 **Grenadier:** When you use a grenade, its Dodge DC increases by 5, its range increases by 10 feet, and radius increases by 5 feet. Additionally, when you use a Primary Operation to throw a grenade, you may throw a second grenade without expending any Operations.  
 **Twice the Pride:** When using a weapon with Detonation or grenade, you may designate a second main target granted that they are within 5 feet of the initial main target.
 
