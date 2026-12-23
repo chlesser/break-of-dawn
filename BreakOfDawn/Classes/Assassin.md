@@ -16,7 +16,7 @@ Grenade Slots: 5
 
 ### Starting Abilities
 **Assassinate**. When you make a melee attack against a creature exposed to the Surprised effect, you may add an additional \+22 (4d10) kinetic damage.  
-**Combat Knife**. You have a knife you may use instead of the normal melee ability. The knife can be thrown up to 20 feet with a dodge of 50 dealing the same amount of kinetic damage as a melee attack but does not count as a melee attack. 
+**Combat Knife**. You have a knife you may use instead of the normal Melee Attack Maneuver. The knife can be thrown up to 20 feet with a dodge of 50 dealing the same amount of kinetic damage as a Melee Attack maneuver but is not considered as a Melee Attack maneuver. 
 
 ### 2nd Lieutenant
 **Hearty:** Add \+4 to your base health.  
