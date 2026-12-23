@@ -1,5 +1,5 @@
 ## Cosmic Homeworld
-When in a cosmic environment, you can ignore the movement penalties associated with combat in space. 
+When in a cosmic environment, you can ignore the movement penalties associated with combat in zero gravity. 
 
 ### Cosmic Background
 *Technician* \- You can spend Secondary Operation making a machine that will help with one interaction of your choice. The machine will add a \+10 to the roll. You can have up to 2 machines active at a time. You may create 3 of these machines per downtime.
